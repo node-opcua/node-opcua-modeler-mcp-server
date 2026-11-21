@@ -3,8 +3,20 @@
   "name": "io.github.node-opcua/node-opcua-modeler-mcp-server",
   "title": "OPC UA Modeler",
   "description": "OPC UA companion spec types, namespace dependencies, and engineering units for AI agents",
-  "version": "1.7.1",
+  "version": "1.7.2",
   "websiteUrl": "https://opcua-modeler.sterfive.io",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/node-opcua/node-opcua-modeler-mcp-server/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/node-opcua/node-opcua-modeler-mcp-server/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/node-opcua/node-opcua-modeler-mcp-server",
     "source": "github"
@@ -13,7 +25,7 @@
     {
       "registryType": "npm",
       "identifier": "node-opcua-modeler-mcp-server",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "registryBaseUrl": "https://registry.npmjs.org",
       "runtimeHint": "npx",
       "transport": {

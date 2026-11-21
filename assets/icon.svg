@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>OPC UA Modeler</title>
+  <!--
+    An OPC UA address-space tree in the notation of OPC 10000-3 Annex C:
+    an ObjectType (rectangle with type shadow) composes, through HasComponent
+    (double tee), an Object (rectangle), a Variable (rounded rectangle) and a
+    Method (pill); the Variable carries a Property through HasProperty
+    (single tee). The faint hexagon echoes the OPC UA Modeler mark.
+    Plain hex colours only: no oklch(), so non-browser rasterisers agree.
+  -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a52d9"/>
+      <stop offset="1" stop-color="#141a52"/>
+    </linearGradient>
+    <linearGradient id="value" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6ff0dc"/>
+      <stop offset="1" stop-color="#2cc4b0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="256" height="256" rx="56" fill="url(#tile)"/>
+  <path d="M128 18 L223 73 V183 L128 238 L33 183 V73 Z" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- References -->
+  <g fill="none" stroke="#c9d3ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 76 V110"/>
+    <path d="M52 140 V110 H204 V140"/>
+    <path d="M128 110 V140"/>
+    <path d="M128 172 V196"/>
+  </g>
+  <!-- HasComponent: double tee at each component -->
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round">
+    <path d="M42 123 H62 M42 132 H62"/>
+    <path d="M118 123 H138 M118 132 H138"/>
+    <path d="M194 123 H214 M194 132 H214"/>
+    <!-- HasProperty: single tee -->
+    <path d="M118 188 H138"/>
+  </g>
+
+  <!-- ObjectType: rectangle with the type shadow -->
+  <rect x="96" y="44" width="80" height="40" fill="#7f95ff"/>
+  <rect x="88" y="36" width="80" height="40" fill="#ffffff"/>
+  <!-- Object -->
+  <rect x="24" y="140" width="56" height="32" fill="#ffffff"/>
+  <!-- Variable: the value, in the accent colour -->
+  <rect x="100" y="140" width="56" height="32" rx="10" fill="url(#value)"/>
+  <!-- Method -->
+  <rect x="176" y="140" width="56" height="32" rx="16" fill="#ffffff"/>
+  <!-- Property (a Variable) -->
+  <rect x="108" y="196" width="40" height="24" rx="8" fill="#e4e9ff"/>
+</svg>
